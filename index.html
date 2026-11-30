@@ -1,0 +1,722 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="New Itefaq Cargo - Air Freight and Cargo Services in Rawalpindi, Pakistan.">
+<title>New Itefaq Cargo | Air Freight & Logistics</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+:root {
+    --navy: #102b46;
+    --blue: #1769aa;
+    --orange: #f5a623;
+    --light: #f5f8fc;
+    --text: #26384b;
+    --muted: #6c7b8b;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--text);
+    line-height: 1.7;
+}
+
+a { text-decoration: none; }
+
+.container {
+    width: 90%;
+    max-width: 1180px;
+    margin: auto;
+}
+
+/* NAVBAR */
+
+header {
+    background: var(--navy);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.logo-icon {
+    background: var(--orange);
+    color: var(--navy);
+    width: 45px;
+    height: 45px;
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+    font-size: 22px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #e4edf5;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.nav-links a:hover { color: var(--orange); }
+
+.nav-btn, .btn {
+    display: inline-block;
+    background: var(--orange);
+    color: var(--navy);
+    padding: 13px 23px;
+    border-radius: 6px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.btn:hover, .nav-btn:hover {
+    background: #ffc15d;
+    transform: translateY(-2px);
+}
+
+.menu-toggle {
+    display: none;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    background:
+        linear-gradient(100deg, rgba(10,34,57,.96), rgba(15,57,91,.78)),
+        url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1800&q=85') center/cover;
+    color: white;
+    padding: 125px 0;
+}
+
+.hero-content { max-width: 700px; }
+
+.eyebrow {
+    color: var(--orange);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 6vw, 67px);
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.hero p {
+    color: #d7e2ec;
+    font-size: 17px;
+    max-width: 610px;
+    margin-bottom: 30px;
+}
+
+.btn-outline {
+    display: inline-block;
+    padding: 12px 23px;
+    color: white;
+    border: 1px solid #ffffff80;
+    border-radius: 6px;
+    margin-left: 10px;
+}
+
+/* STATS */
+
+.stats {
+    background: white;
+    box-shadow: 0 10px 35px #102b4610;
+    position: relative;
+    margin-top: -35px;
+    border-radius: 12px;
+    padding: 28px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    text-align: center;
+    gap: 20px;
+}
+
+.stat h3 {
+    color: var(--blue);
+    font-size: 21px;
+}
+
+.stat p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* GENERAL SECTIONS */
+
+section { padding: 85px 0; }
+
+.section-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 45px;
+}
+
+.section-heading h2 {
+    color: var(--navy);
+    font-size: 36px;
+    line-height: 1.25;
+    margin: 12px 0;
+}
+
+.section-heading p { color: var(--muted); }
+
+/* SERVICES */
+
+.services {
+    background: var(--light);
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    background: white;
+    padding: 32px;
+    border-radius: 12px;
+    border: 1px solid #e9eef4;
+    transition: .3s;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px #102b4612;
+}
+
+.service-icon {
+    width: 58px;
+    height: 58px;
+    display: grid;
+    place-items: center;
+    background: #eaf3fc;
+    color: var(--blue);
+    font-size: 25px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.service-card h3 {
+    color: var(--navy);
+    margin-bottom: 10px;
+}
+
+.service-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* ABOUT */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.about-image {
+    height: 390px;
+    border-radius: 15px;
+    background:
+      linear-gradient(#102b4630,#102b4630),
+      url('https://images.unsplash.com/photo-1494412651409-8963ce7935a7?auto=format&fit=crop&w=900&q=85') center/cover;
+}
+
+.about-content h2 {
+    font-size: 36px;
+    line-height: 1.25;
+    color: var(--navy);
+    margin: 12px 0 18px;
+}
+
+.about-content p { color: var(--muted); }
+
+.about-list {
+    list-style: none;
+    margin: 22px 0;
+}
+
+.about-list li {
+    margin: 12px 0;
+    color: var(--text);
+}
+
+.about-list i {
+    color: var(--blue);
+    margin-right: 10px;
+}
+
+/* LOCATION */
+
+.location {
+    background: var(--light);
+}
+
+.location-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.contact-card {
+    background: white;
+    border-radius: 12px;
+    padding: 35px;
+}
+
+.contact-card h3 {
+    color: var(--navy);
+    margin-bottom: 20px;
+}
+
+.contact-item {
+    display: flex;
+    gap: 15px;
+    margin: 22px 0;
+}
+
+.contact-item i {
+    color: var(--blue);
+    font-size: 21px;
+    width: 30px;
+    margin-top: 4px;
+}
+
+.contact-item strong {
+    display: block;
+    color: var(--navy);
+}
+
+.contact-item span {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.map {
+    min-height: 350px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.map iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 350px;
+    border: 0;
+}
+
+/* CTA */
+
+.cta {
+    background: var(--navy);
+    color: white;
+    text-align: center;
+}
+
+.cta h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.cta p {
+    color: #cbd8e5;
+    margin-bottom: 25px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #091d30;
+    color: #c3d0dc;
+    padding: 35px 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+footer a { color: var(--orange); }
+
+/* RESPONSIVE */
+
+@media(max-width: 768px) {
+    .menu-toggle { display: block; }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 82px;
+        left: 0;
+        width: 100%;
+        background: var(--navy);
+        padding: 20px 5%;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .nav-links.active { display: flex; }
+
+    .nav-btn { display: none; }
+
+    .hero { padding: 85px 0; }
+
+    .stats, .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-grid, .location-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-image { height: 280px; }
+
+    section { padding: 60px 0; }
+
+    .section-heading h2,
+    .about-content h2,
+    .cta h2 { font-size: 29px; }
+
+    .btn-outline {
+        margin: 12px 0 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="container navbar">
+
+        <a href="#home" class="logo">
+            <span class="logo-icon">NI</span>
+            <span>NEW ITEFAQ CARGO</span>
+        </a>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#location">Location</a></li>
+        </ul>
+
+        <a href="#location" class="nav-btn">Contact Us</a>
+
+        <div class="menu-toggle" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </div>
+
+    </div>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+    <div class="container">
+        <div class="hero-content">
+
+            <span class="eyebrow">Cargo & Air Freight Services</span>
+
+            <h1>Moving Your Cargo.<br>Connecting Your World.</h1>
+
+            <p>
+                Welcome to New Itefaq Cargo. Your local cargo and
+                air freight service contact in Rawalpindi, Pakistan.
+                Get in touch to discuss your shipping requirements.
+            </p>
+
+            <a href="#location" class="btn">
+                Find Our Location <i class="fas fa-arrow-right"></i>
+            </a>
+
+            <a href="#services" class="btn-outline">
+                Explore Services
+            </a>
+
+        </div>
+    </div>
+</section>
+
+<!-- STATS -->
+
+<div class="container">
+    <div class="stats">
+
+        <div class="stat">
+            <h3><i class="fas fa-plane"></i> Air Freight</h3>
+            <p>Air Cargo Enquiries</p>
+        </div>
+
+        <div class="stat">
+            <h3><i class="fas fa-box"></i> Cargo</h3>
+            <p>Cargo Service Support</p>
+        </div>
+
+        <div class="stat">
+            <h3><i class="fas fa-location-dot"></i> Rawalpindi</h3>
+            <p>Pakistan</p>
+        </div>
+
+    </div>
+</div>
+
+<!-- SERVICES -->
+
+<section class="services" id="services">
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="eyebrow">Our Services</span>
+            <h2>Cargo Solutions For Your Needs</h2>
+            <p>
+                Contact New Itefaq Cargo for information
+                about cargo and air freight service options.
+            </p>
+        </div>
+
+        <div class="service-grid">
+
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-plane-departure"></i>
+                </div>
+                <h3>Air Freight</h3>
+                <p>
+                    Discuss your air cargo requirements and
+                    available shipment service options with our team.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-box-open"></i>
+                </div>
+                <h3>Cargo Services</h3>
+                <p>
+                    Get assistance with your cargo enquiries
+                    and the information needed for your shipment.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-map-marked-alt"></i>
+                </div>
+                <h3>Local Support</h3>
+                <p>
+                    Visit our location near Liaquat Bagh
+                    on Liaqat Road, Rawalpindi.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+    <div class="container about-grid">
+
+        <div class="about-image"></div>
+
+        <div class="about-content">
+
+            <span class="eyebrow">About Our Company</span>
+
+            <h2>Welcome To New Itefaq Cargo</h2>
+
+            <p>
+                New Itefaq Cargo is a transportation service
+                located in Rawalpindi, Pakistan, listed under
+                the Air Freight Companies category.
+            </p>
+
+            <p style="margin-top:12px">
+                Our location near Liaquat Bagh provides a
+                convenient point for customers looking for
+                cargo and air freight service enquiries.
+            </p>
+
+            <ul class="about-list">
+                <li><i class="fas fa-check-circle"></i> Convenient Rawalpindi location</li>
+                <li><i class="fas fa-check-circle"></i> Cargo service enquiries</li>
+                <li><i class="fas fa-check-circle"></i> Air freight enquiries</li>
+                <li><i class="fas fa-check-circle"></i> Easy access to directions</li>
+            </ul>
+
+            <a href="#location" class="btn">Visit Our Location</a>
+
+        </div>
+    </div>
+</section>
+
+<!-- LOCATION & CONTACT -->
+
+<section class="location" id="location">
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="eyebrow">Find Us</span>
+            <h2>Visit Our Office</h2>
+            <p>
+                Find New Itefaq Cargo near Liaquat Bagh,
+                Rawalpindi, Pakistan.
+            </p>
+        </div>
+
+        <div class="location-grid">
+
+            <div class="contact-card">
+
+                <h3>Contact Information</h3>
+
+                <div class="contact-item">
+                    <i class="fas fa-location-dot"></i>
+                    <div>
+                        <strong>Office Address</strong>
+                        <span>
+                            J356+454, Liaqat Rd, Liaquat Bagh,
+                            Rawalpindi, Punjab 46000, Pakistan
+                        </span>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <strong>Phone Number</strong>
+                        <span>Contact number not currently available.</span>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-globe"></i>
+                    <div>
+                        <strong>Website</strong>
+                        <span>Official website information not available.</span>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <strong>Working Hours</strong>
+                        <span>Please confirm current timings before visiting.</span>
+                    </div>
+                </div>
+
+                <a class="btn"
+                   href="https://www.google.com/maps/dir/?api=1&destination=33.6077767,73.0606176"
+                   target="_blank" rel="noopener">
+                    <i class="fas fa-location-arrow"></i>
+                    Get Directions
+                </a>
+
+            </div>
+
+            <div class="map">
+                <iframe
+                    src="https://maps.google.com/maps?q=33.6077767,73.0606176&z=17&output=embed"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+
+<section class="cta">
+    <div class="container">
+        <span class="eyebrow">New Itefaq Cargo</span>
+        <h2>Looking For Cargo Services?</h2>
+        <p>
+            Get in touch with New Itefaq Cargo in Rawalpindi
+            to discuss your shipment requirements.
+        </p>
+        <a href="#location" class="btn">Find Our Office</a>
+    </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    <div class="container footer-content">
+        <div>
+            <strong>NEW ITEFAQ CARGO</strong>
+            <p>Air Freight & Cargo Services</p>
+        </div>
+
+        <div>
+            © <span id="year"></span> New Itefaq Cargo.
+            All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+function toggleMenu() {
+    document.getElementById('navLinks').classList.toggle('active');
+}
+
+document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', () => {
+        document.getElementById('navLinks').classList.remove('active');
+    });
+});
+
+document.getElementById('year').textContent =
+    new Date().getFullYear();
+</script>
+
+</body>
+</html>
